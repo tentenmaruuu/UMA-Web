@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>空の未確認生物 | UMA図鑑</title>
+  <link rel="stylesheet" href="css/column.css">
+</head>
+<body>
+
+  <!-- 共通：ヘッダー -->
+  <header class="site-header">
+    <p class="site-title"><a href="index.html">UMA図鑑</a></p>
+    <p class="site-lead">未確認生物 調査ファイル</p>
+  </header>
+
+  <div class="layout">
+
+    <!-- 共通：サイドバー（aria-current="page" を現在のページに付ける） -->
+    <aside class="sidebar">
+      <nav aria-label="メインメニュー">
+        <ul class="nav-list">
+        <li><a href="index.html">トップ</a></li>
+        <li><a href="land.html">陸のUMA</a></li>
+        <li><a href="water.html">水中のUMA</a></li>
+        <li><a href="sky.html" aria-current="page">空のUMA</a></li>
+        <li><a href="sightings.html">コラム</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <h1 class="page-title">空の未確認生物</h1>
+      <p class="page-lead">上空や夜空で目撃されたUMAの調査ファイルです。</p>
+
+      <!-- 追加するときは「1体ここから〜ここまで」をコピーして貼り付ける -->
+      <div class="uma-list">
+
+        <!-- ▼ 1体ここから -->
+        <article class="uma-card">
+          <div class="uma-card__image">
+            <img src="images/no-image.svg" alt="モスマンの画像">
+          </div>
+          <div class="uma-card__body">
+            <h2 class="uma-card__name">モスマン</h2>
+            <span class="uma-card__area">アメリカ</span>
+            <dl class="uma-card__ratings">
+              <div><dt>危険度</dt><dd class="stars" role="img" aria-label="5段階中4">★★★★☆</dd></div>
+              <div><dt>目撃度</dt><dd class="stars" role="img" aria-label="5段階中3">★★★☆☆</dd></div>
+            </dl>
+            <p class="uma-card__story">「赤く光る目をした翼のある影が、車を追うように飛んできた。羽ばたく音はしなかった。」</p>
+          </div>
+        </article>
+        <!-- ▲ 1体ここまで -->
+
+        <!-- ▼ 1体ここから -->
+        <article class="uma-card">
+          <div class="uma-card__image">
+            <img src="images/no-image.svg" alt="サンダーバードの画像">
+          </div>
+          <div class="uma-card__body">
+            <h2 class="uma-card__name">サンダーバード</h2>
+            <span class="uma-card__area">北アメリカ</span>
+            <dl class="uma-card__ratings">
+              <div><dt>危険度</dt><dd class="stars" role="img" aria-label="5段階中4">★★★★☆</dd></div>
+              <div><dt>目撃度</dt><dd class="stars" role="img" aria-label="5段階中2">★★☆☆☆</dd></div>
+            </dl>
+            <p class="uma-card__story">「小型飛行機かと思ったら、翼が上下に動いていた。影が畑をまるごと覆ったように見えた。」</p>
+          </div>
+        </article>
+        <!-- ▲ 1体ここまで -->
+
+        <!-- ▼ 1体ここから -->
+        <article class="uma-card">
+          <div class="uma-card__image">
+            <img src="images/no-image.svg" alt="スカイフィッシュの画像">
+          </div>
+          <div class="uma-card__body">
+            <h2 class="uma-card__name">スカイフィッシュ</h2>
+            <span class="uma-card__area">メキシコ</span>
+            <dl class="uma-card__ratings">
+              <div><dt>危険度</dt><dd class="stars" role="img" aria-label="5段階中1">★☆☆☆☆</dd></div>
+              <div><dt>目撃度</dt><dd class="stars" role="img" aria-label="5段階中4">★★★★☆</dd></div>
+            </dl>
+            <p class="uma-card__story">「撮った映像をコマ送りすると、棒状の何かが高速で横切っていた。肉眼では全く気づかなかった。」</p>
+          </div>
+        </article>
+        <!-- ▲ 1体ここまで -->
+      </div>
+    </main>
+
+  </div>
+
+  <!-- 共通：フッター -->
+  <footer class="site-footer">
+    <p>&copy; UMA図鑑　※掲載内容はレイアウト確認用のダミーです</p>
+  </footer>
+
+</body>
+</html>

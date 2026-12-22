@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>水中の未確認生物 | UMA図鑑</title>
+  <link rel="stylesheet" href="css/column.css">
+</head>
+<body>
+
+  <!-- 共通：ヘッダー -->
+  <header class="site-header">
+    <p class="site-title"><a href="index.html">UMA図鑑</a></p>
+    <p class="site-lead">未確認生物 調査ファイル</p>
+  </header>
+
+  <div class="layout">
+
+    <!-- 共通：サイドバー（aria-current="page" を現在のページに付ける） -->
+    <aside class="sidebar">
+      <nav aria-label="メインメニュー">
+        <ul class="nav-list">
+        <li><a href="index.html">トップ</a></li>
+        <li><a href="land.html">陸のUMA</a></li>
+        <li><a href="water.html" aria-current="page">水中のUMA</a></li>
+        <li><a href="sky.html">空のUMA</a></li>
+        <li><a href="sightings.html">コラム</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <main class="main">
+      <h1 class="page-title">水中の未確認生物</h1>
+      <p class="page-lead">湖や海、川などで目撃されたUMAの調査ファイルです。</p>
+
+      <!-- 追加するときは「1体ここから〜ここまで」をコピーして貼り付ける -->
+      <div class="uma-list">
+
+        <!-- ▼ 1体ここから -->
+        <article class="uma-card">
+          <div class="uma-card__image">
+            <img src="images/no-image.svg" alt="ネッシーの画像">
+          </div>
+          <div class="uma-card__body">
+            <h2 class="uma-card__name">ネッシー</h2>
+            <span class="uma-card__area">イギリス・ネス湖</span>
+            <dl class="uma-card__ratings">
+              <div><dt>危険度</dt><dd class="stars" role="img" aria-label="5段階中2">★★☆☆☆</dd></div>
+              <div><dt>目撃度</dt><dd class="stars" role="img" aria-label="5段階中5">★★★★★</dd></div>
+            </dl>
+            <p class="uma-card__story">「湖面に長い首のようなものが突き出て、ゆっくり進んでいった。波の跡だけがしばらく残っていた。」</p>
+          </div>
+        </article>
+        <!-- ▲ 1体ここまで -->
+
+        <!-- ▼ 1体ここから -->
+        <article class="uma-card">
+          <div class="uma-card__image">
+            <img src="images/no-image.svg" alt="モケーレ・ムベンベの画像">
+          </div>
+          <div class="uma-card__body">
+            <h2 class="uma-card__name">モケーレ・ムベンベ</h2>
+            <span class="uma-card__area">アフリカ・コンゴ</span>
+            <dl class="uma-card__ratings">
+              <div><dt>危険度</dt><dd class="stars" role="img" aria-label="5段階中3">★★★☆☆</dd></div>
+              <div><dt>目撃度</dt><dd class="stars" role="img" aria-label="5段階中2">★★☆☆☆</dd></div>
+            </dl>
+            <p class="uma-card__story">「沼の向こうで、ゾウほどの体が水に沈んでいった。地元の人は近づくなと言っていた。」</p>
+          </div>
+        </article>
+        <!-- ▲ 1体ここまで -->
+
+        <!-- ▼ 1体ここから -->
+        <article class="uma-card">
+          <div class="uma-card__image">
+            <img src="images/no-image.svg" alt="クラーケンの画像">
+          </div>
+          <div class="uma-card__body">
+            <h2 class="uma-card__name">クラーケン</h2>
+            <span class="uma-card__area">北欧の海</span>
+            <dl class="uma-card__ratings">
+              <div><dt>危険度</dt><dd class="stars" role="img" aria-label="5段階中5">★★★★★</dd></div>
+              <div><dt>目撃度</dt><dd class="stars" role="img" aria-label="5段階中1">★☆☆☆☆</dd></div>
+            </dl>
+            <p class="uma-card__story">「凪いでいた海が急に泡立ち、船より太い腕が見えた。あの海域にはもう戻りたくない。」</p>
+          </div>
+        </article>
+        <!-- ▲ 1体ここまで -->
+      </div>
+    </main>
+
+  </div>
+
+  <!-- 共通：フッター -->
+  <footer class="site-footer">
+    <p>&copy; UMA図鑑　※掲載内容はレイアウト確認用のダミーです</p>
+  </footer>
+
+</body>
+</html>
